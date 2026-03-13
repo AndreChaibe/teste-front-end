@@ -1,0 +1,55 @@
+@use "../../styles/mixins/flex.scss";
+@use "../../styles/variables/colors.scss";
+
+.header {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  height: 144px;
+  margin: auto 80px;
+  color: colors.$color-muted;
+
+  ul {
+    @include flex.flex-between;
+    gap: 24px;
+    font-size: 12px;
+    margin: 8px 0px;
+  }
+
+  ul li {
+    display: flex;
+    align-items: center;
+  }
+
+  ul li img {
+    margin-right: 8px;
+  }
+
+  ul li span {
+    font-weight: 600;
+    color: colors.$color-secondary;
+  }
+
+  .header-main {
+    @include flex.flex-between;
+    width: 100%;
+    margin: 6px 0px 10px 0px;
+    padding: 12px 0px;
+    border-top: 1px solid colors.$color-bg-subtle;
+  }
+
+  nav {
+    padding: 10px 70px;
+    width: 100%;
+    border-top: 1px solid colors.$color-bg-subtle;
+    box-shadow: 0px 8px 16px #3930131f;
+  }
+
+  nav .categories-nav li a {
+    font-size: 12px;
+  }
+
+  nav ul .categories-nav li img {
+    width: 30px;
+  }
+}

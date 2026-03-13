@@ -1,0 +1,49 @@
+@use "../../styles/mixins/flex.scss";
+@use "../../styles/mixins/arrow.scss";
+@use "../../styles/variables/colors.scss";
+
+.products {
+  @include flex.flex-center;
+  flex-direction: column;
+  position: relative;
+  margin: 90px 37px ;
+}
+
+.products .products-header {
+  @include flex.flex-center;
+}
+
+.products .products-header h2 {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 700;
+  margin: auto 34px;
+  color: colors.$color-secondary;
+}
+
+.products .products-header .bar {
+  width: 300px;
+  height: 3px;
+  background-color: colors.$color-bg-subtle;
+}
+
+.products .tags {
+  @include flex.flex-center;
+  margin: 5px 0px 15px 0px;
+}
+
+.products .tags li {
+  padding: 7px 57px;
+  border: 1px solid colors.$color-border;
+  border-left: none;
+}
+
+.products .tags li:first-child {
+  border-left: 1px solid colors.$color-border;
+}
+
+.products .tags .selected a {
+  font-weight: bold;
+  color: colors.$color-secondary;
+}
+

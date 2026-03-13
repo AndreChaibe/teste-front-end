@@ -1,0 +1,43 @@
+@use "../../styles/variables/colors.scss";
+
+.hero {
+  margin-top: 35px;
+  background: url("../../assets/images/banner-black-friday.jpg") center/cover no-repeat;
+  background-position: bottom;
+  background-size: 140%;
+  width: 100%;
+}
+
+.hero-content {
+  width: 50%;
+  background: linear-gradient(-90deg, transparent 0%, rgba(0, 0, 0, 0.877) 70%),;
+  display: flex;
+  color: #fff;
+  flex-direction: column;
+  padding: 78px 0px 50px 80px;
+  gap: 15px;
+
+  h1 {
+    font-size: 48px;
+  }
+
+  p {
+    font-size: 32px;
+  }
+
+  p span {
+    font-weight: bold;
+    color: colors.$color-highlight;
+  }
+}
+
+.hero-content button {
+  width: 218px;
+  font-weight: 600;
+  text-align: center;
+  color: colors.$color-purple-dark;
+  background-color: colors.$color-highlight;
+  padding: 13px 0px;
+  border-radius: 6px;
+  margin: 30px 49px 5px 0px;
+}

@@ -1,0 +1,47 @@
+@use "../../styles/variables/colors.scss";
+@use "../../styles/mixins/flex";
+
+.brand-section {
+  @include flex.flex-center;
+  flex-direction: column;
+  gap: 32px;
+  margin: 0px 95px 90px 95px;
+}
+
+.brand-section .brand-section-title {
+  font-size: 30px;
+  margin-bottom: 32px;
+  font-weight: 700;
+  color: colors.$color-secondary;
+}
+
+.brand-section-list {
+  @include flex.flex-between;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 30px;
+
+  &__item {
+    @include flex.flex-center;
+    width: 211px;
+    height: 211px;
+    border-radius: 50%;
+    background-color: #fff;
+    box-shadow: 0px 7px 20px 0px #00000021;
+    cursor: pointer;
+    transition:
+      box-shadow 0.2s ease,
+      transform 0.2s ease;
+
+    &:hover {
+      box-shadow: 0px 6px 24px rgba(0, 0, 0, 0.14);
+      transform: translateY(-2px);
+    }
+  }
+
+  &__logo {
+    width: 117px;
+    height: 34; 
+}
+}

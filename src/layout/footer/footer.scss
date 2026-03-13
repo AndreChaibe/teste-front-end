@@ -1,0 +1,112 @@
+@use "../../styles/variables/colors.scss";
+@use "../../styles/mixins/flex";
+
+.footer {
+  background-color: colors.$color-footer-bg;
+
+  &__top {
+    @include flex.flex-between;
+    align-items: flex-start;
+    padding: 56px 95px;
+    gap: 90px;
+  }
+
+  &__brand {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 445px;
+    padding-right: 48px;
+    border-right: 1px solid #d0d0d0;
+  }
+
+  &__logo {
+    width: 160px;
+    height: auto;
+  }
+
+  &__description {
+    font-size: 14px;
+    color: colors.$color-gray-dark;
+    max-width: 300px;
+    line-height: 1.6;
+  }
+
+  &__social {
+    display: flex;
+    align-items: flex-start;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 20px;
+
+    a {
+      display: flex;
+      align-items: center;
+      color: #4a4a4a;
+      transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+
+      &:hover {
+        color: #1a1a1a;
+        transform: translateY(-2px);
+      }
+    }
+  }
+
+  &__links {
+    @include flex.flex-between;
+    align-items: flex-start;
+    flex: 1;
+    gap: 48px;
+    padding-left: 48px;
+  }
+
+  &__nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: colors.$color-footer-link;
+  }
+
+  &__nav-title {
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 4px;
+  }
+
+  &__nav-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-family: "Work Sans", sans-serif;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    a {
+      font-size: 0.875rem;
+      color: colors.$color-footer-link;
+      text-decoration: none;
+      transition: color 0.2s ease;
+
+      &:hover {
+        color: #1a1a1a;
+      }
+    }
+  }
+
+  &__bottom {
+    @include flex.flex-center;
+    font-size: 13px;
+    border-top: 1px solid #d0d0d0;
+    padding: 13px 95px;
+  }
+
+  &__copyright {
+    font-size: 0.875rem;
+    color: #6b6b6b;
+    text-align: center;
+  }
+}

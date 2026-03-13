@@ -1,0 +1,26 @@
+@use "../mixins/flex.scss";
+@use "../variables/colors.scss";
+
+.header-main .search-bar {
+  @include flex.flex-between;
+  width: 630px;
+  height: 48px;
+  border-radius: 10px;
+}
+
+.search-bar,
+.search-bar input {
+  background-color: colors.$color-bg-subtle;
+}
+
+.search-bar input {
+  padding-left: 14px;
+  font-size: 14px;
+  width: 85%;
+}
+
+.search-bar img {
+  width: 28px;
+  height: 28px;
+  margin-right: 16px;
+}

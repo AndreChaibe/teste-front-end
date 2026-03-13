@@ -1,0 +1,52 @@
+@use "../../styles/mixins/flex.scss";
+@use "../../styles/variables/colors.scss";
+
+.partners-banner {
+  @include flex.flex-center;
+  gap: 13px;
+}
+
+.partners-banner .partner-banner-item {
+  color: #fff;
+  border-radius: 15px;
+  margin: 0px 0px 90px 0px;
+  background: url("../../assets/images/banner-partner.jpg") no-repeat center;
+  background-size: cover;
+  width: 563px;
+  height: 330px;
+}
+
+.partners-banner .partner-banner-item .content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.925) 115%);
+  padding: 0px 20px 30px 44px;
+}
+
+.partners-banner .partner-banner-item .content, .partners-banner .partner-banner-item {
+  border-radius: 15px;
+}
+
+.partners-banner .partner-banner-item .content h2 {
+  font-weight: 700;
+  font-size: 35px;
+}
+
+.partners-banner .partner-banner-item .content p {
+  margin: 8px 0px 30px 0px;
+  max-width: 220px;
+}
+
+.partners-banner .partner-banner-item .content button {
+  font-weight: bold;
+  letter-spacing: 8%;
+  font-size: 16px;
+  color: colors.$color-purple-dark;
+  background-color: colors.$color-highlight;
+  padding: 10px 26px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
